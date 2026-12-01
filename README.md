@@ -1,26 +1,22 @@
-# MonetizaêÂ§êÂ£o: PortfêÂ³lio, Ofertas, PreêÂ§os e Clientes v6.2
+[![arckhe-curso-monetizacao-criadores — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Monetização: Portfólio, Ofertas, Preços e Clientes v6.2
 
+Curso gratuito ARCKHÉ AI: 24 aulas, oito módulos, calculadora de orçamento, três pacotes, três peças reais produzidas pelo aluno, portfólio PDF, plano de sete dias e vinte modelos de abordagem com três adaptações próprias. Estimativa: 12–18 horas com peças existentes; produção de peças novas exige tempo adicional.
 
-Curso gratuito ARCKHê AI: 24 aulas, oito mêÂ³dulos, calculadora de orêÂ§amento, trêÂªs pacotes, trêÂªs peêÂ§as reais produzidas pelo aluno, portfêÂ³lio PDF, plano de sete dias e vinte modelos de abordagem com trêÂªs adaptaêÂ§êÂµes prêÂ³prias. Estimativa: 12ê¢â¬â18 horas com peêÂ§as existentes; produêÂ§êÂ£o de peêÂ§as novas exige tempo adicional.
+Rita, Celso, Estúdio Linha e Bruma são fictícios. Preços públicos são exemplos datados e não recomendações. Taxas da calculadora são premissas de simulação, não orientação tributária. O curso não promete renda, envia mensagens, abre empresas ou realiza pagamentos. Os cursos ARCKHÉ AI são gratuitos.
 
-Rita, Celso, EstêÂºdio Linha e Bruma sêÂ£o fictêÂ­cios. PreêÂ§os pêÂºblicos sêÂ£o exemplos datados e nêÂ£o recomendaêÂ§êÂµes. Taxas da calculadora sêÂ£o premissas de simulaêÂ§êÂ£o, nêÂ£o orientaêÂ§êÂ£o tributêÂ¡ria. O curso nêÂ£o promete renda, envia mensagens, abre empresas ou realiza pagamentos. Os cursos ARCKHê sêÂ£o gratuitos.
+Ilustrações do recurso nativo do Codex solicitado pelo usuário. A ferramenta não oferece seletor ou confirmação da versão 2.5. Progresso de leitura não comprova execução dos exercícios. Não há videoaulas gravadas ou casos comerciais reais simulados como resultados.
 
-IlustraêÂ§êÂµes do recurso nativo do Codex solicitado pelo usuêÂ¡rio. A ferramenta nêÂ£o oferece seletor ou confirmaêÂ§êÂ£o da versêÂ£o 2.5. Progresso de leitura nêÂ£o comprova execuêÂ§êÂ£o dos exercêÂ­cios. NêÂ£o hêÂ¡ videoaulas gravadas ou casos comerciais reais simulados como resultados.
+Reconstrução: python3 montar-apoio.py; python3 montar.py.
 
-ReconstruêÂ§êÂ£o: python3 montar-apoio.py; python3 montar.py.
+## English / Español
 
-## English / EspaêÂ±ol
+[English](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/es/)
 
-[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
-
-ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
+Após montar o português, reaplique os catálogos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -28,21 +24,14 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem não chama modelos nem redes. Mudanças na fonte PT exigem revisar os catálogos `i18n/`. O motor oficial `assets/curso.js` é preservado; a proteção de importação é gerada em `assets/curso-i18n.js` e nas edições traduzidas.
 
-EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
+Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas, não testes com alunos reais.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/300-monetizacao-portfolio-ofertas-precos-e-clientes/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/cursos/300-monetizacao-portfolio-ofertas-precos-e-clientes/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/cursos/)
+<!-- /arckhe-backlink:v1 -->
