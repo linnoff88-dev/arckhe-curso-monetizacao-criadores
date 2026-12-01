@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo TESTE-HUMANO.md v6. Personas: Rita, criadora de 36 anos, e Celso, artesêo de 56 anos. Leigos em programaçêo, mas capazes de produzir imagens e editar vídeos curtos, conforme contexto do curso. Leitura simulada em celular, intervalo de 15 minutos; nêo é teste com pessoas reais.
 
-Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral 4–6; caderno.html, calculadora.html e abordagens.html; capturas de 390 px em output/curso-monetizacao-criadores/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Após correçêo da aula 6, houve nova leitura do HTML. Nêo houve contato com fornecedores, contrataçêo, negociaçêo ou operaçêo de serviços externos.
+Evidências: AGENTS.md, context/overview.md e current-state.md; HTML integral 4–6; caderno.html, calculadora.html e abordagens.html; capturas de 390 px em output/arckhe-curso-monetizacao-criadores/capturas/aula-{4,5,6}, arquivos 02, 04, 06 e 08 de cada aula vistos com view_image. Após correçêo da aula 6, houve nova leitura do HTML. Nêo houve contato com fornecedores, contrataçêo, negociaçêo ou operaçêo de serviços externos.
 
 ## Aula 4 — Calcule custos em reais antes de escolher a margem
 

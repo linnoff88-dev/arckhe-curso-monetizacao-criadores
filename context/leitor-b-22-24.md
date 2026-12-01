@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. TESTE-HUMANO.md v6. Personas: Rita, criadora de 36 anos; Celso, artesêo de 56 anos. Público sem programaçêo, já capaz de produzir imagens e vídeos curtos. Leitura simulada no celular, intervalo de 15 minutos; nêo teste humano real.
 
-Evidências: regras e contexto, HTML integral 22–24, caderno/modelo de proposta/lista final, calculadora e biblioteca de 20 abordagens; capturas de 390 px em output/curso-monetizacao-criadores/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 vistos com view_image. Sem geraçêo, publicaçêo, envio de mensagens ou operaçêo comercial.
+Evidências: regras e contexto, HTML integral 22–24, caderno/modelo de proposta/lista final, calculadora e biblioteca de 20 abordagens; capturas de 390 px em output/arckhe-curso-monetizacao-criadores/capturas/aula-{22,23,24}, arquivos 02, 04, 06 e 08 vistos com view_image. Sem geraçêo, publicaçêo, envio de mensagens ou operaçêo comercial.
 
 ## Aula 22 — Monte uma proposta que pode ser conferida
 
