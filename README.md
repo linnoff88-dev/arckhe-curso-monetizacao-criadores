@@ -31,7 +31,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/cursos/300-monetizacao-portfolio-ofertas-precos-e-clientes/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-monetizacao-criadores/)
 <!-- /arckhe-backlink:v1 -->
